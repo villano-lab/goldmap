@@ -10,6 +10,12 @@ goldpan and goldsluice do the checking, so a file goldmap writes is one they acc
 exactly as `load` checks a file) and then `goldsluice check` lists the raw files it would process. goldmap sits on top of both; nothing in them
 depends on it (NSDF-Data issue 162).
 
+## How gold* fits together
+
+![How gold* fits together](https://raw.githubusercontent.com/villano-lab/goldmap/develop/docs/gold-star.svg)
+
+goldpan, goldsluice and goldmap are together **gold\*** ("gold star"). What the parts are: [How gold* fits together](https://github.com/villano-lab/goldmap/blob/develop/docs/gold-star.md).
+
 ## Use
 
 ```

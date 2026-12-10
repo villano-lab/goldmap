@@ -4,6 +4,10 @@ All notable changes to goldmap. The format follows [Keep a Changelog](https://ke
 
 ## [Unreleased]
 
+### Added
+
+- The diagram of how gold* fits together, in `docs/` and the README.
+
 ## [0.1.0] - 2026-11-04
 
 The first release. It needs `goldpan` 0.3.0 and `goldsluice` 0.1.0 (both on PyPI): `pip install goldmap`.
