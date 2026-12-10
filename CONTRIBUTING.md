@@ -49,3 +49,7 @@ goldmap is published as `goldmap` (https://pypi.org/project/goldmap/) by `.githu
 One-time setup (maintainer): GitHub, *Settings*, *Environments*, new environment `pypi`, *Required reviewers* yourself, and under *Deployment branches and tags* allow only tags matching `v*`. PyPI, project `goldmap`, *Manage*, *Publishing*, *Add a new publisher*, GitHub: owner `villano-lab`, repository `goldmap`, workflow `publish-goldmap.yml`, environment `pypi`. Then run the dry run once. A version on PyPI can never be replaced, so run the dry run first. **An AI agent never pushes a release tag.**
 
 goldmap depends on `goldpan` and `goldsluice`, so a release of goldmap needs a released goldpan (and goldsluice) that has what it uses; the `dependencies` in `pyproject.toml` say which.
+
+## The gold* diagram
+
+`docs/gold-star.svg` and `docs/gold-star.md` are the reference for how goldpan, goldsluice and goldmap (gold*) work together. A change to how they work together updates them in the same piece of work, in all three repositories (the master copy is in goldpan).
